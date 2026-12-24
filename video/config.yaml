@@ -1,0 +1,49 @@
+# Video Engine Configuration
+directories:
+  raw: "raw_photages"
+  references: "refrences"
+  exported: "exported"
+  temp: ".temp"
+
+hardware_acceleration:
+  # On macOS with Apple Silicon/Intel, VideoToolbox enables fast hardware encoding
+  enabled: true
+  encoder_h264: "h264_videotoolbox"
+  encoder_hevc: "hevc_videotoolbox"
+  # Fallback software encoder if hardware acceleration fails
+  fallback_encoder: "libx264"
+
+presets:
+  shorts:
+    width: 1080
+    height: 1920
+    fps: 30
+    bitrate: "6M"
+    aspect_mode: "blur_pad" # Options: blur_pad, center_crop, fit_black_bars
+    audio_bitrate: "192k"
+    default_bgm_volume: 0.18
+    default_voice_volume: 1.0
+
+  landscape:
+    width: 1920
+    height: 1080
+    fps: 60
+    bitrate: "10M"
+    aspect_mode: "fit_black_bars" # Options: fit_black_bars, center_crop
+    audio_bitrate: "320k"
+    default_bgm_volume: 0.15
+    default_voice_volume: 1.0
+
+  landscape_4k:
+    width: 3840
+    height: 2160
+    fps: 60
+    bitrate: "30M"
+    aspect_mode: "fit_black_bars"
+    audio_bitrate: "320k"
+
+watermark:
+  position: "top_right" # top_right, top_left, bottom_right, bottom_left, center
+  padding: 30
+  scale_width: 160
+  opacity: 0.85

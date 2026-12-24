@@ -1,0 +1,13 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build caches
+.cache/
+**/.cache/
+.remotion/
+**/.remotion/
+
+# System files
+.DS_Store

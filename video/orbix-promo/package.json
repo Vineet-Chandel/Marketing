@@ -1,0 +1,25 @@
+{
+  "name": "orbix-promo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion preview",
+    "build": "npm run build:16x9 && npm run build:9x16",
+    "build:16x9": "remotion render Main out/orbix-promo-16x9.mp4 --codec=h264 --video-bitrate=10M",
+    "build:9x16": "remotion render Vertical out/orbix-promo-9x16.mp4 --codec=h264 --video-bitrate=10M"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/codemods": "^4.0.544",
+    "@remotion/google-fonts": "^4.0.0",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.4.0"
+  }
+}

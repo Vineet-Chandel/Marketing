@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Large output files (optional, comment out if you want to track exported videos in git)
+# exported/*.mp4
+# exported/*.mov
+
+# Temp files
+*.tmp
+temp/
